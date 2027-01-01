@@ -16,7 +16,7 @@ https://nicolaskocher.netlify.app/
 
 ### Prerequisites
 
-- Node.js (v18 or higher)
+- Node.js (v20.19 or higher; v22 recommended)
 - npm or yarn
 
 ### Installation
